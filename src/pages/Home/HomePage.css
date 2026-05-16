@@ -1,0 +1,8 @@
+.home-page {
+  min-height: 100vh;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 24% 22%, rgba(24, 240, 255, 0.16), transparent 28%),
+    radial-gradient(circle at 78% 68%, rgba(255, 44, 85, 0.14), transparent 30%),
+    #060606;
+}

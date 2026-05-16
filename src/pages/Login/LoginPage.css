@@ -1,0 +1,52 @@
+.simple-page {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 96px 20px 32px;
+  background: #101014;
+}
+
+.login-panel {
+  width: min(100%, 380px);
+}
+
+.login-panel h1 {
+  margin: 0 0 28px;
+  font-size: 28px;
+}
+
+.login-form {
+  display: grid;
+  gap: 18px;
+}
+
+.login-form label {
+  display: grid;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 14px;
+}
+
+.login-form input {
+  height: 46px;
+  padding: 0 14px;
+  color: #fff;
+  background: #1b1b21;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  outline: none;
+}
+
+.login-form input:focus {
+  border-color: #18f0ff;
+}
+
+.login-form button {
+  height: 46px;
+  color: #fff;
+  cursor: pointer;
+  background: #ff2c55;
+  border: 0;
+  border-radius: 6px;
+  font-weight: 700;
+}
