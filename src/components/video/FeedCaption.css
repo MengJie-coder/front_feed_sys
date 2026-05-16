@@ -1,0 +1,35 @@
+.feed-caption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 5;
+  display: grid;
+  gap: 8px;
+  padding: 88px 76px 28px 22px;
+  color: #fff;
+  text-align: left;
+  background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.72));
+}
+
+.feed-caption strong {
+  font-size: 16px;
+}
+
+.feed-caption p,
+.feed-caption span {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.feed-caption p {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+.feed-caption span {
+  color: rgba(255, 255, 255, 0.82);
+}
